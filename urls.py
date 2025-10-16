@@ -1,0 +1,6 @@
+from django.urls import path
+from . import views # Importa las vistas de tu app
+
+urlpatterns = [
+    path('', views.index, name='index'), # Define la URL raíz de tu app para la vista 'index'
+]
